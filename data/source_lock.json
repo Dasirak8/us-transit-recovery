@@ -1,0 +1,13 @@
+{
+  "dataset": "FTA Complete Monthly Ridership (with Adjustments and Estimates)",
+  "license": "Public Domain U.S. Government",
+  "dataset_rows_updated_utc": "2026-12-01T13:23:50Z",
+  "retrieval_utc": "2026-12-14T01:13:33+00:00",
+  "url": "https://data.transportation.gov/resource/8bui-9xvu.csv?%24select=ntd_id%2Cmode%2Ctos%2Cdate%2Cupt%2Cvrh%2Cmode_type_of_service_status%2Creporter_type&%24where=ntd_id+in+%28%2710003%27%2C%2720008%27%2C%2730030%27%2C%2750066%27%29+and+mode+in+%28%27HR%27%2C%27MB%27%29+and+tos%3D%27DO%27+and+date+%3E%3D+%272019-01-01T00%3A00%3A00%27+and+date+%3C+%272026-01-01T00%3A00%3A00%27&%24order=ntd_id%2Cmode%2Cdate&%24limit=1000",
+  "rows": 672,
+  "scoped_sha256": "4cc57a0e82a060adf6571fa73ce731ea341d49424ce221d3a3527709ea1e4bcd",
+  "original_bytes": 59768,
+  "original_sha256": "f4a12a6e90599d65f855fda34ebaaa9274ddc49ad1ee824384e078facc644b4a",
+  "annual_rows": 56,
+  "annual_sha256": "a37a18a8ef8b0ba47febe950c090864472f34a4b5b5ce7b2b7f90bfaae67e14c"
+}
